@@ -15,6 +15,8 @@ Werkt met PlayStation (PS4/PS5), Xbox, Nintendo Switch, GameSir en de meeste and
 - **Turbo** – van 1 tot 100 keer per seconde, met live meting. Met een kant-en-klare **Rocket League-preset** voor wall dashes.
 - **Extra knoppen** – boven- en achterknoppen (zoals L4/R4/L5/R5 van de GameSir G7 Pro) toevoegen, leren en koppelen.
 - **Clip-overlay** – elke nieuwe clip uit Medal of NVIDIA krijgt vanzelf je controller-input in beeld. Met ingebouwde editor om te knippen en te delen (Discord, WhatsApp).
+- **Live overlay** – je controller live op je scherm, bovenop je game (doorklikbaar). Kies scherm, plek, grootte en of hij zichtbaar is in opnames.
+- **Eigen controller** – maak je eigen overlay: thema's, kleuren, tekst, vrij tekenen, eigen of standaard vorm (Xbox, PlayStation, Switch, Retro…), een afbeelding in de vorm, en knoppen verslepen. Sleep de overlay precies waar je hem wilt.
 - **Live overzicht** – een tekening van je controller die meebeweegt.
 - **Muis & sticks** – stick als muis, gevoeligheid en dode zone.
 - **Profielen** – per game, te exporteren en te delen.
