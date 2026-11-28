@@ -19,6 +19,7 @@ Werkt met PlayStation (PS4/PS5), Xbox, Nintendo Switch, GameSir en de meeste and
 - **Muis & sticks** – stick als muis, gevoeligheid en dode zone.
 - **Profielen** – per game, te exporteren en te delen.
 - **Instellingen** – starten met Windows, Nederlands / English, accentkleur, sneltoets op de controller om alles aan/uit te zetten.
+- **Automatische updates** – PadMapper ziet zelf wanneer er een nieuwe versie is en werkt zich met één klik bij. Je instellingen en profielen blijven bewaard.
 
 ## Installeren
 
