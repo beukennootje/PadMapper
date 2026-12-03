@@ -16,9 +16,9 @@ Werkt met PlayStation (PS4/PS5), Xbox, Nintendo Switch, GameSir en de meeste and
 - **Extra knoppen** – boven- en achterknoppen (zoals L4/R4/L5/R5 van de GameSir G7 Pro) toevoegen, leren en koppelen.
 - **Clip-overlay** – elke nieuwe clip uit Medal of NVIDIA krijgt vanzelf je controller-input in beeld. Met ingebouwde editor om te knippen en te delen (Discord, WhatsApp).
 - **Live overlay** – je controller live op je scherm, bovenop je game (doorklikbaar). Kies scherm, plek, grootte en of hij zichtbaar is in opnames.
-- **Eigen controller** – maak je eigen overlay: thema's, kleuren, tekst, vrij tekenen, eigen of standaard vorm (Xbox, PlayStation, Switch, Retro…), een afbeelding in de vorm, en knoppen verslepen. Sleep de overlay precies waar je hem wilt.
+- **Eigen controller** – maak je eigen overlay: thema's, kleuren, tekst, vrij tekenen, eigen of standaard vorm (Xbox, PlayStation, Switch, Retro…), een afbeelding in de vorm. Elke knop los verslepen, kleuren of verbergen (ook A/B/X/Y, elke D-pad-pijl en Start/Select/Home). Sleep de overlay precies waar je hem wilt.
 - **Live overzicht** – een tekening van je controller die meebeweegt.
-- **Muis & sticks** – stick als muis, gevoeligheid en dode zone.
+- **Muis & sticks** – stick als muis, gevoeligheid en dode zone. Links-/rechts-/middelklikken en scrollen op je controller (vasthouden = blijven scrollen), of scrollen met de andere stick.
 - **Profielen** – per game, te exporteren en te delen.
 - **Instellingen** – starten met Windows, Nederlands / English, accentkleur, sneltoets op de controller om alles aan/uit te zetten.
 - **Systeemvak** – met het kruisje verdwijnt PadMapper naar het systeemvak (rechtsonder bij de klok) en blijft gewoon werken. Rechtsklik op het pictogram voor mapping, live overlay, profiel en afsluiten.
@@ -32,6 +32,8 @@ Werkt met PlayStation (PS4/PS5), Xbox, Nintendo Switch, GameSir en de meeste and
 
 Nodig: Windows 10 of 11 (64-bit).
 
+**Bijwerken:** heb je PadMapper al? Dan meldt de app zelf dat er een nieuwe versie is: klik op **Nu bijwerken** (of ga naar *Instellingen → Updates*). Je kunt ook gewoon de nieuwe installer downloaden en er overheen installeren. Je profielen, instellingen en ontwerpen blijven altijd bewaard.
+
 ## Rocket League – wall dash
 
 Zet turbo op een knop die je in Rocket League niet gebruikt (bijv. L3 of een achterknop), met als toets **Rechtermuisknop** (= springen op toetsenbord). Houd die knop vast tegen de muur. Begin rond 15–25 keer per seconde.
@@ -44,6 +46,6 @@ Gebruik turbo liever niet in ranked of toernooien.
 
 ---
 
-**English:** PadMapper maps any controller to keyboard & mouse with turbo (1–100/s), extra back/top buttons and an automatic controller overlay for your Medal/NVIDIA clips. [Download the installer](../../releases/latest).
+**English:** PadMapper maps any controller to keyboard & mouse with turbo (1–100/s), extra back/top buttons, mouse clicks and scrolling on your controller, a custom controller overlay designer and an automatic overlay for your Medal/NVIDIA clips. The app is available in English (Settings → Language). [Download the installer](../../releases/latest) – already installed? The app updates itself with one click.
 
 © PadMapper – alle rechten voorbehouden. Zie [LICENSE](LICENSE).
